@@ -39,6 +39,17 @@ body {
   font-family: 'Playfair Display', serif;
 }
 
+/* ─── Base Mobile Layout Fixes ────────────────────────────────────────── */
+body {
+  /* Prevent horizontal scroll bounce on iOS */
+  overflow-x: hidden;
+  width: 100%;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+
 /* ─── Scrollbar ─────────────────────────────────────────────────────────── */
 ::-webkit-scrollbar { width: 6px; }
 ::-webkit-scrollbar-track { background: var(--charcoal); }
@@ -205,6 +216,8 @@ body {
   cursor: pointer;
   transition: all 0.3s ease;
   text-transform: capitalize;
+  white-space: nowrap; /* Prevent breaking on mobile */
+  flex-shrink: 0; /* Keep shape in scrolling list */
 }
 .category-pill:hover {
   border-color: var(--saffron);
@@ -215,6 +228,15 @@ body {
   border-color: var(--saffron);
   color: white;
   box-shadow: 0 4px 15px rgba(230, 92, 0, 0.4);
+}
+
+/* Hide scrollbar for category container on mobile */
+#category-container {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+#category-container::-webkit-scrollbar {
+  display: none; /* Chrome, Safari and Opera */
 }
 
 /* ─── Add to Cart Button ────────────────────────────────────────────────── */
@@ -395,7 +417,7 @@ body {
   color: var(--warm-white);
   padding: 14px 16px;
   border-radius: 10px;
-  font-size: 0.95rem;
+  font-size: 16px; /* Prevents iOS auto-zoom on focus */
   width: 100%;
   transition: border-color 0.3s ease, box-shadow 0.3s ease;
   outline: none;
@@ -455,8 +477,33 @@ body {
 
 /* ─── Responsive ────────────────────────────────────────────────────────── */
 @media (max-width: 768px) {
-  .hero-title { font-size: 2.5rem !important; }
-  #cart-sidebar { width: 100% !important; }
+  /* Scale typography */
+  .hero-title { font-size: clamp(2.5rem, 8vw, 3.5rem) !important; line-height: 1.1 !important; }
+  h2 { font-size: 2rem !important; }
+  
+  /* Full-width cart */
+  #cart-sidebar { width: 100% !important; border-left: none; }
+  
+  /* Section padding reductions */
+  section.py-24 { padding-top: 4rem !important; padding-bottom: 4rem !important; }
+  section.py-20 { padding-top: 3.5rem !important; padding-bottom: 3.5rem !important; }
+  
+  /* Touch target sizes */
+  .btn-primary, .btn-outline { padding: 12px 24px; min-height: 44px; display: flex; align-items: center; justify-content: center; }
+  
+  /* Remove fixed heights on mobile for cards */
+  .card[style*="height:280px"] { height: auto !important; min-height: 220px; }
+  
+  /* Story section image padding */
+  .story-card-wrapper { margin-top: 2rem; }
+}
+
+@media (max-width: 480px) {
+  /* Smaller screens */
+  .hero-title { font-size: 2.2rem !important; }
+  .qty-btn { width: 36px; height: 36px; /* larger for thumbs */ }
+  .cart-header-title { font-size: 1.5rem !important; }
+  .toast { min-width: calc(100vw - 48px); right: 24px; left: 24px; }
 }
 
 /* ─── Confirm Page ──────────────────────────────────────────────────────── */
