@@ -1,6 +1,8 @@
+require("dotenv").config();
 const express = require("express");
 const cors = require("cors");
 const path = require("path");
+const mongoose = require("mongoose");
 
 const menuRoutes = require("./routes/menu");
 const orderRoutes = require("./routes/orders");
@@ -34,11 +36,32 @@ app.get("*", (req, res) => {
   res.sendFile(path.join(__dirname, "../frontend/index.html"));
 });
 
-// ─── Start Server ─────────────────────────────────────────────────────────────
-app.listen(PORT, () => {
-  console.log(`\n🍛 Bong Biryani Server is live!`);
-  console.log(`   Local:  http://localhost:${PORT}`);
-  console.log(`   API:    http://localhost:${PORT}/api/health\n`);
-});
+// ─── Database & Server Initialization ─────────────────────────────────────────
+const MONGODB_URI = process.env.MONGODB_URI;
+
+if (MONGODB_URI) {
+  mongoose
+    .connect(MONGODB_URI)
+    .then(() => {
+      console.log("✅ Connected to MongoDB");
+      startServer();
+    })
+    .catch((err) => {
+      console.error("❌ MongoDB connection error:", err.message);
+      console.log("⚠️  Falling back to file-based storage...");
+      startServer();
+    });
+} else {
+  console.log("⚠️  No MONGODB_URI found in environment variables. Using local file storage for testing.");
+  startServer();
+}
+
+function startServer() {
+  app.listen(PORT, () => {
+    console.log(`\n🍛 Bong Biryani Server is live!`);
+    console.log(`   Local:  http://localhost:${PORT}`);
+    console.log(`   API:    http://localhost:${PORT}/api/health\n`);
+  });
+}
 
 module.exports = app;

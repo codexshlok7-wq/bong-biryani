@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard — Bong Biryani</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/css/custom.css" />
+  <style>
+    /* Admin specific styles */
+    .admin-card {
+      background: var(--charcoal-mid);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .status-badge {
+      padding: 4px 10px;
+      border-radius: 50px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    .status-Received { background: rgba(230, 92, 0, 0.1); color: #FF8C42; border: 1px solid rgba(230, 92, 0, 0.3); }
+    .status-Preparing { background: rgba(212, 160, 23, 0.1); color: #f0c040; border: 1px solid rgba(212, 160, 23, 0.3); }
+    .status-Out { background: rgba(52, 168, 83, 0.1); color: #34A853; border: 1px solid rgba(52, 168, 83, 0.3); }
+    .status-Delivered { background: rgba(255, 255, 255, 0.05); color: #9ca3af; border: 1px solid rgba(255, 255, 255, 0.1); }
+    
+    select.status-select {
+      background: var(--charcoal);
+      color: var(--warm-white);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      outline: none;
+    }
+    select.status-select:focus { border-color: var(--saffron); }
+  </style>
+</head>
+<body class="bg-[#1a1a1a] text-[#FFF8F0] min-h-screen flex flex-col">
+
+  <!-- Navbar -->
+  <nav class="px-6 py-4 border-b border-[rgba(230,92,0,0.2)] bg-[#1a1a1a] flex items-center justify-between sticky top-0 z-50">
+    <div class="flex items-center gap-3">
+      <span style="font-size:1.6rem">🍛</span>
+      <span class="font-display text-lg font-bold gradient-text">Bong Biryani Admin</span>
+    </div>
+    <div class="flex items-center gap-4">
+      <span id="live-indicator" class="flex items-center gap-2 text-xs font-semibold text-[#34A853]">
+        <span class="w-2 h-2 rounded-full bg-[#34A853] animate-pulse"></span> Live
+      </span>
+      <button onclick="logoutAdmin()" class="text-xs text-gray-400 hover:text-white">Logout</button>
+    </div>
+  </nav>
+
+  <!-- Login Overlay -->
+  <div id="login-overlay" class="fixed inset-0 z-[100] bg-[#1a1a1a] flex items-center justify-center px-4">
+    <div class="card p-8 w-full max-w-sm text-center">
+      <span style="font-size:3rem">🔐</span>
+      <h2 class="font-display text-2xl font-bold mt-4 mb-2">Admin Login</h2>
+      <p class="text-sm text-gray-400 mb-6">Enter the password to view live orders.</p>
+      <form id="admin-login-form" class="space-y-4">
+        <input type="password" id="admin-password" class="form-input" placeholder="Password" required />
+        <p id="login-error" class="form-error"></p>
+        <button type="submit" class="btn-primary w-full">Access Dashboard</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Dashboard Content -->
+  <main class="flex-1 p-6" id="dashboard-content" style="display:none">
+    <div class="max-w-7xl mx-auto">
+      
+      <div class="flex flex-col md:flex-row md:items-center justify-between mb-8 gap-4">
+        <div>
+          <h1 class="font-display text-3xl font-bold">Live Orders</h1>
+          <p class="text-sm text-gray-400 mt-1">Orders auto-refresh every 10 seconds.</p>
+        </div>
+        
+        <!-- Stats summary -->
+        <div class="flex gap-4">
+          <div class="admin-card py-3 px-5 flex flex-col items-center">
+            <span class="text-2xl font-bold text-[#E65C00]" id="stat-active">0</span>
+            <span class="text-xs text-gray-400 uppercase tracking-wider">Active</span>
+          </div>
+          <div class="admin-card py-3 px-5 flex flex-col items-center">
+            <span class="text-2xl font-bold text-[#FFF8F0]" id="stat-total">0</span>
+            <span class="text-xs text-gray-400 uppercase tracking-wider">Total</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Orders Grid -->
+      <div id="orders-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+        <!-- Filled by JS -->
+      </div>
+      
+      <!-- Empty state -->
+      <div id="orders-empty" class="text-center py-20" style="display:none">
+        <div style="font-size:4rem">📭</div>
+        <h3 class="text-xl font-bold mt-4">No orders yet</h3>
+        <p class="text-gray-400">When customers place orders, they will appear here.</p>
+      </div>
+
+    </div>
+  </main>
+
+  <div id="toast-container"></div>
+  
+  <script src="/js/main.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>
