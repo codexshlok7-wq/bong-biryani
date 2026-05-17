@@ -1,0 +1,21 @@
+{
+  "name": "bong-biryani",
+  "version": "1.0.0",
+  "description": "Bong Biryani - Authentic Kolkata Biryani in Barasat",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "keywords": ["biryani", "restaurant", "barasat", "kolkata"],
+  "author": "Bong Biryani",
+  "license": "MIT"
+}

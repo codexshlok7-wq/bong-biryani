@@ -1,0 +1,134 @@
+[
+  {
+    "id": "mb001",
+    "name": "Kolkata Mutton Biryani",
+    "category": "biryani",
+    "price": 220,
+    "description": "The legendary Kolkata-style biryani with tender mutton, aromatic basmati rice, a perfectly boiled egg & aloo. Slow-cooked with saffron and dum method.",
+    "spiceLevel": "medium",
+    "isVeg": false,
+    "isBestseller": true,
+    "image": "mutton-biryani"
+  },
+  {
+    "id": "cb001",
+    "name": "Chicken Biryani",
+    "category": "biryani",
+    "price": 180,
+    "description": "Juicy chicken pieces marinated in secret spices, layered with fragrant basmati rice and cooked to perfection using the traditional dum method.",
+    "spiceLevel": "medium",
+    "isVeg": false,
+    "isBestseller": true,
+    "image": "chicken-biryani"
+  },
+  {
+    "id": "eb001",
+    "name": "Egg Biryani",
+    "category": "biryani",
+    "price": 130,
+    "description": "Classic Kolkata-style biryani with boiled eggs, aloo, and fragrant saffron rice. A vegetarian's delight with the full biryani experience.",
+    "spiceLevel": "mild",
+    "isVeg": true,
+    "isBestseller": false,
+    "image": "egg-biryani"
+  },
+  {
+    "id": "pb001",
+    "name": "Prawn Biryani",
+    "category": "biryani",
+    "price": 260,
+    "description": "Succulent prawns cooked with whole spices and aromatic basmati rice, a coastal twist to Kolkata's beloved biryani tradition.",
+    "spiceLevel": "medium",
+    "isVeg": false,
+    "isBestseller": false,
+    "image": "prawn-biryani"
+  },
+  {
+    "id": "mc001",
+    "name": "Mutton Chaap",
+    "category": "chaap",
+    "price": 180,
+    "description": "Slow-cooked tender mutton ribs braised in rich aromatic gravy with a perfect balance of spices. The perfect side to your biryani.",
+    "spiceLevel": "medium",
+    "isVeg": false,
+    "isBestseller": true,
+    "image": "mutton-chaap"
+  },
+  {
+    "id": "cc001",
+    "name": "Chicken Chaap",
+    "category": "chaap",
+    "price": 150,
+    "description": "Full chicken leg marinated and slow-cooked in a rich, spiced gravy. Tender, juicy, and packed with authentic Bengali flavours.",
+    "spiceLevel": "medium",
+    "isVeg": false,
+    "isBestseller": false,
+    "image": "chicken-chaap"
+  },
+  {
+    "id": "sc001",
+    "name": "Special Chaap Platter",
+    "category": "chaap",
+    "price": 280,
+    "description": "Our signature platter featuring both mutton and chicken chaap, served with roomali roti and tangy onion salad.",
+    "spiceLevel": "medium",
+    "isVeg": false,
+    "isBestseller": true,
+    "image": "special-chaap"
+  },
+  {
+    "id": "fr001",
+    "name": "Firni",
+    "category": "desserts",
+    "price": 80,
+    "description": "Creamy, velvety rice pudding set in earthen pots, flavoured with cardamom and rose water. A classic Mughal dessert done right.",
+    "spiceLevel": "none",
+    "isVeg": true,
+    "isBestseller": false,
+    "image": "firni"
+  },
+  {
+    "id": "rs001",
+    "name": "Rasgulla",
+    "category": "desserts",
+    "price": 60,
+    "description": "Soft, spongy cottage cheese balls soaked in light sugar syrup. The iconic Bengali sweet to end your meal on a perfect note.",
+    "spiceLevel": "none",
+    "isVeg": true,
+    "isBestseller": false,
+    "image": "rasgulla"
+  },
+  {
+    "id": "rh001",
+    "name": "Rose Sharbat",
+    "category": "drinks",
+    "price": 50,
+    "description": "Refreshing chilled rose sherbet made with natural rose essence. The perfect cooling companion to spicy biryani.",
+    "spiceLevel": "none",
+    "isVeg": true,
+    "isBestseller": false,
+    "image": "rose-sharbat"
+  },
+  {
+    "id": "lm001",
+    "name": "Masala Lassi",
+    "category": "drinks",
+    "price": 70,
+    "description": "Thick, creamy yogurt-based drink with a hint of roasted cumin and black salt. A traditional Bengali refresher.",
+    "spiceLevel": "none",
+    "isVeg": true,
+    "isBestseller": false,
+    "image": "masala-lassi"
+  },
+  {
+    "id": "mb002",
+    "name": "Half Mutton Biryani",
+    "category": "biryani",
+    "price": 130,
+    "description": "A smaller portion of our legendary Kolkata Mutton Biryani — ideal for solo dining or as a combo side.",
+    "spiceLevel": "medium",
+    "isVeg": false,
+    "isBestseller": false,
+    "image": "half-mutton-biryani"
+  }
+]

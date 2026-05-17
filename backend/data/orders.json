@@ -1,0 +1,29 @@
+[
+  {
+    "orderId": "BB-2A2B5D30",
+    "status": "received",
+    "placedAt": "2026-05-17T00:58:54.769Z",
+    "estimatedTime": "30-45 minutes",
+    "customer": {
+      "name": "rahul banarjee",
+      "phone": "8984347808",
+      "address": "barasat genji mill 700125",
+      "notes": ""
+    },
+    "items": [
+      {
+        "id": "mb001",
+        "name": "Kolkata Mutton Biryani",
+        "price": 220,
+        "quantity": 1,
+        "lineTotal": 220
+      }
+    ],
+    "pricing": {
+      "subtotal": 220,
+      "tax": 11,
+      "deliveryFee": 30,
+      "total": 261
+    }
+  }
+]

@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bong Biryani — Authentic Kolkata Biryani in Barasat</title>
+  <meta name="description" content="Bong Biryani brings the legendary taste of Kolkata's iconic dum biryani straight to Barasat. Order online for delivery or visit us today." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/css/custom.css" />
+</head>
+<body class="bg-[#1a1a1a] text-[#FFF8F0]">
+
+  <!-- ── Navbar ───────────────────────────────────────────────────────── -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 px-6 py-4 flex items-center justify-between" style="background:transparent">
+    <a href="/" class="flex items-center gap-3">
+      <span style="font-size:1.8rem">🍛</span>
+      <div>
+        <span class="font-display text-xl font-bold gradient-text">Bong Biryani</span>
+        <p class="text-xs text-gray-400 -mt-1">Barasat, West Bengal</p>
+      </div>
+    </a>
+    <div class="hidden md:flex items-center gap-8">
+      <a href="/" class="nav-link text-sm font-medium text-[#FFF8F0]">Home</a>
+      <a href="/menu.html" class="nav-link text-sm font-medium text-gray-400 hover:text-[#FFF8F0]">Menu</a>
+      <a href="/menu.html" class="btn-primary text-sm py-2 px-5">Order Now</a>
+    </div>
+    <div class="flex items-center gap-4 md:hidden">
+      <a href="/menu.html" class="btn-primary text-xs py-2 px-4">Order</a>
+      <button id="mobile-menu-toggle" class="text-gray-300 p-1">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden fixed top-0 left-0 right-0 bottom-0 z-40 pt-20 px-6 pb-6" style="background:rgba(26,26,26,0.98);backdrop-filter:blur(16px)">
+    <div class="flex flex-col gap-6 items-center mt-10">
+      <a href="/" class="text-2xl font-display font-semibold text-[#FFF8F0]">Home</a>
+      <a href="/menu.html" class="text-2xl font-display font-semibold text-gray-400">Menu</a>
+      <a href="/menu.html" class="btn-primary mt-4">Order Now</a>
+    </div>
+  </div>
+
+  <!-- ── Hero Section ──────────────────────────────────────────────────── -->
+  <section class="hero-bg min-h-screen flex items-center justify-center relative" style="padding-top:80px">
+    <div class="hero-grain"></div>
+    <div id="particle-container" class="absolute inset-0 pointer-events-none overflow-hidden"></div>
+
+    <!-- Decorative rings -->
+    <div class="absolute" style="width:600px;height:600px;border:1px solid rgba(230,92,0,0.08);border-radius:50%;top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none"></div>
+    <div class="absolute" style="width:800px;height:800px;border:1px solid rgba(230,92,0,0.04);border-radius:50%;top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none"></div>
+
+    <div class="relative z-10 max-w-5xl mx-auto px-6 text-center">
+      <!-- Badge -->
+      <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full mb-8" style="background:rgba(230,92,0,0.15);border:1px solid rgba(230,92,0,0.3)">
+        <span>⭐</span>
+        <span class="text-xs font-semibold text-[#E65C00] uppercase tracking-wider">Barasat's #1 Biryani Destination</span>
+      </div>
+
+      <h1 class="font-display hero-title text-5xl md:text-7xl font-bold leading-tight mb-6" style="font-size:clamp(2.5rem,6vw,5rem)">
+        The <span class="gradient-text">Soul</span> of<br/>
+        Kolkata Biryani
+      </h1>
+      <p class="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto mb-4 leading-relaxed" style="font-weight:300">
+        Every grain tells a story. Every bite carries decades of Mughal heritage,<br class="hidden md:block"/> reimagined in the heart of Barasat.
+      </p>
+      <p class="text-[#E65C00] font-semibold mb-10 text-lg">🍛 Dum-cooked • Saffron-kissed • Delivered fresh</p>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+        <a href="/menu.html" class="btn-primary text-base px-10 py-4">🍽️ View Full Menu</a>
+        <a href="/menu.html" class="btn-outline text-base px-10 py-4">🛵 Order Now</a>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+        <svg class="w-6 h-6 text-[#E65C00]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Stats Strip ────────────────────────────────────────────────────── -->
+  <section class="py-10 px-6" style="background:rgba(230,92,0,0.06);border-top:1px solid rgba(230,92,0,0.15);border-bottom:1px solid rgba(230,92,0,0.15)">
+    <div class="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+      <div>
+        <p class="font-display text-3xl font-bold gradient-text">5000+</p>
+        <p class="text-sm text-gray-400 mt-1">Happy Customers</p>
+      </div>
+      <div>
+        <p class="font-display text-3xl font-bold gradient-text">12+</p>
+        <p class="text-sm text-gray-400 mt-1">Signature Recipes</p>
+      </div>
+      <div>
+        <p class="font-display text-3xl font-bold gradient-text">4.0★</p>
+        <p class="text-sm text-gray-400 mt-1">Google Maps Rating</p>
+      </div>
+      <div>
+        <p class="font-display text-3xl font-bold gradient-text">45 min</p>
+        <p class="text-sm text-gray-400 mt-1">Avg. Delivery Time</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Our Story ──────────────────────────────────────────────────────── -->
+  <section class="py-24 px-6">
+    <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+      <div class="reveal">
+        <div class="flex items-start gap-4 mb-6">
+          <div class="story-accent"></div>
+          <div>
+            <p class="text-xs uppercase tracking-widest text-[#E65C00] font-semibold mb-2">Our Heritage</p>
+            <h2 class="font-display text-4xl font-bold text-[#FFF8F0] leading-tight">The Bong Biryani<br/><em>Story</em></h2>
+          </div>
+        </div>
+        <p class="text-gray-300 leading-relaxed mb-5" style="font-size:1.05rem">
+          Born from a family recipe passed down three generations, Bong Biryani started as a humble kitchen dream — to bring the authentic <strong class="text-[#FFF8F0]">Kolkata Dum Biryani</strong> experience to every household in Barasat.
+        </p>
+        <p class="text-gray-400 leading-relaxed mb-5">
+          What sets us apart is the method. We slow-cook each batch in sealed <em>handis</em> over wood-fire, using aged Basmati rice, premium saffron, and a 27-spice masala blend that no recipe book can replicate.
+        </p>
+        <p class="text-gray-400 leading-relaxed mb-8">
+          From our signature <strong class="text-[#E65C00]">Kolkata Mutton Biryani</strong> to the velvety <strong class="text-[#E65C00]">Firni</strong>, every dish carries the warmth of Bengali hospitality.
+        </p>
+        <a href="/menu.html" class="btn-primary inline-block">Explore the Menu →</a>
+      </div>
+      <div class="reveal" style="transition-delay:0.2s">
+        <div class="relative">
+          <!-- Decorative image card -->
+          <div class="card p-8 text-center" style="background:linear-gradient(135deg,#2d1200,#1a0a00)">
+            <div style="font-size:8rem;line-height:1">🍛</div>
+            <h3 class="font-display text-2xl font-bold mt-4 mb-2 gradient-text">Kolkata Mutton Biryani</h3>
+            <p class="text-gray-400 text-sm">Our flagship — slow-cooked for 3 hours, served piping hot</p>
+            <div class="flex justify-center gap-4 mt-6">
+              <div class="text-center">
+                <p class="text-2xl font-bold text-[#E65C00]">₹220</p>
+                <p class="text-xs text-gray-400">Full Plate</p>
+              </div>
+              <div class="text-center">
+                <p class="text-2xl font-bold text-[#E65C00]">₹130</p>
+                <p class="text-xs text-gray-400">Half Plate</p>
+              </div>
+            </div>
+            <a href="/menu.html" class="btn-cart inline-block mt-6 rounded-full px-8 py-3 text-sm font-semibold" style="background:linear-gradient(135deg,#E65C00,#FF8C42);color:white;text-decoration:none;border-radius:50px">Order This Now</a>
+          </div>
+          <!-- Floating tag -->
+          <div class="absolute -top-4 -right-4 px-4 py-2 rounded-full text-xs font-bold text-[#1a1a1a]" style="background:linear-gradient(135deg,#D4A017,#f0c040)">⭐ Bestseller</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider max-w-4xl px-6"></div>
+
+  <!-- ── Featured Items ─────────────────────────────────────────────────── -->
+  <section class="py-24 px-6">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-14 reveal">
+        <p class="text-xs uppercase tracking-widest text-[#E65C00] font-semibold mb-3">Must Try</p>
+        <h2 class="font-display text-4xl font-bold">Crowd Favourites</h2>
+      </div>
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div class="card p-6 reveal" style="transition-delay:0.1s">
+          <div class="text-5xl mb-4">🍛</div>
+          <span class="bestseller-badge">⭐ Bestseller</span>
+          <h3 class="font-display text-xl font-bold mt-3 mb-2">Kolkata Mutton Biryani</h3>
+          <p class="text-gray-400 text-sm mb-4">Tender mutton, aloo, egg in saffron dum rice</p>
+          <div class="flex items-center justify-between">
+            <span class="text-2xl font-bold text-[#E65C00]">₹220</span>
+            <a href="/menu.html" class="btn-primary text-xs px-5 py-2">Order</a>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="card p-6 reveal" style="transition-delay:0.2s">
+          <div class="text-5xl mb-4">🍖</div>
+          <span class="bestseller-badge">⭐ Bestseller</span>
+          <h3 class="font-display text-xl font-bold mt-3 mb-2">Special Chaap Platter</h3>
+          <p class="text-gray-400 text-sm mb-4">Mutton + chicken chaap with roomali roti</p>
+          <div class="flex items-center justify-between">
+            <span class="text-2xl font-bold text-[#E65C00]">₹280</span>
+            <a href="/menu.html" class="btn-primary text-xs px-5 py-2">Order</a>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="card p-6 reveal" style="transition-delay:0.3s">
+          <div class="text-5xl mb-4">🍮</div>
+          <h3 class="font-display text-xl font-bold mt-3 mb-2">Firni</h3>
+          <p class="text-gray-400 text-sm mb-4">Creamy rice pudding in earthen pots with rose & cardamom</p>
+          <div class="flex items-center justify-between">
+            <span class="text-2xl font-bold text-[#E65C00]">₹80</span>
+            <a href="/menu.html" class="btn-primary text-xs px-5 py-2">Order</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider max-w-4xl px-6"></div>
+
+  <!-- ── Opening Hours ───────────────────────────────────────────────────── -->
+  <section class="py-24 px-6">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-12 reveal">
+        <p class="text-xs uppercase tracking-widest text-[#E65C00] font-semibold mb-3">Visit Us</p>
+        <h2 class="font-display text-4xl font-bold">Opening Hours</h2>
+      </div>
+      <div class="hours-card p-8 reveal" style="transition-delay:0.1s">
+        <div class="grid md:grid-cols-2 gap-8">
+          <div>
+            <h3 class="font-semibold text-[#E65C00] mb-4 flex items-center gap-2">🕐 Dine-In & Takeaway</h3>
+            <div class="space-y-3">
+              <div class="flex justify-between text-sm"><span class="text-gray-400">Monday – Friday</span><span class="font-semibold">11:00 AM – 10:30 PM</span></div>
+              <div class="flex justify-between text-sm"><span class="text-gray-400">Saturday</span><span class="font-semibold">10:00 AM – 11:00 PM</span></div>
+              <div class="flex justify-between text-sm"><span class="text-gray-400">Sunday</span><span class="font-semibold">10:00 AM – 11:00 PM</span></div>
+            </div>
+          </div>
+          <div>
+            <h3 class="font-semibold text-[#E65C00] mb-4 flex items-center gap-2">🛵 Home Delivery</h3>
+            <div class="space-y-3">
+              <div class="flex justify-between text-sm"><span class="text-gray-400">Monday – Friday</span><span class="font-semibold">12:00 PM – 10:00 PM</span></div>
+              <div class="flex justify-between text-sm"><span class="text-gray-400">Saturday – Sunday</span><span class="font-semibold">11:00 AM – 10:30 PM</span></div>
+              <div class="flex justify-between text-sm"><span class="text-gray-400">Delivery Radius</span><span class="font-semibold text-[#E65C00]">Barasat &amp; nearby</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="section-divider mt-8 mb-6"></div>
+        <div class="grid md:grid-cols-2 gap-4 text-sm text-gray-300">
+          <div class="flex items-center gap-3"><span class="text-xl">📍</span><span>Bidhan Market, Taki Rd, Barasat, West Bengal 700124</span></div>
+          <div class="flex items-center gap-3"><span class="text-xl">📞</span><span>+91 98765 43210</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider max-w-4xl px-6"></div>
+
+  <!-- ── Photo Gallery ─────────────────────────────────────────────────────── -->
+  <section class="py-24 px-6">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-12 reveal">
+        <p class="text-xs uppercase tracking-widest text-[#E65C00] font-semibold mb-3">From Our Kitchen</p>
+        <h2 class="font-display text-4xl font-bold">A Glimpse Inside</h2>
+        <p class="text-gray-400 mt-3">Real photos from our Bidhan Market, Barasat restaurant</p>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+        <!-- Real Google Maps storefront photo -->
+        <div class="reveal col-span-2 md:col-span-1" style="transition-delay:0.1s">
+          <div class="relative overflow-hidden rounded-2xl" style="height:280px">
+            <img src="/images/storefront.png" alt="Bong Biryani Barasat storefront — Bidhan Market" class="w-full h-full object-cover object-top transition-transform duration-700 hover:scale-105" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <div style="display:none;height:280px;background:linear-gradient(135deg,#2d1200,#1a0a00);align-items:center;justify-content:center;font-size:5rem;border-radius:16px">🏪</div>
+            <div class="absolute inset-0" style="background:linear-gradient(to top,rgba(0,0,0,0.5) 0%,transparent 50%);border-radius:16px"></div>
+            <div class="absolute bottom-4 left-4">
+              <span class="text-xs font-semibold text-white px-3 py-1 rounded-full" style="background:rgba(230,92,0,0.8)">📍 Our Restaurant</span>
+            </div>
+          </div>
+        </div>
+        <!-- Real Google Maps neon sign photo -->
+        <div class="reveal" style="transition-delay:0.2s">
+          <div class="relative overflow-hidden rounded-2xl" style="height:280px">
+            <img src="/images/neon-sign.png" alt="Bong Biryani Barasat neon sign — The Taste of Royality" class="w-full h-full object-cover object-top transition-transform duration-700 hover:scale-105" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <div style="display:none;height:280px;background:linear-gradient(135deg,#1a0000,#0d0000);align-items:center;justify-content:center;font-size:5rem;border-radius:16px">✨</div>
+            <div class="absolute inset-0" style="background:linear-gradient(to top,rgba(0,0,0,0.5) 0%,transparent 50%);border-radius:16px"></div>
+            <div class="absolute bottom-4 left-4">
+              <span class="text-xs font-semibold text-white px-3 py-1 rounded-full" style="background:rgba(0,0,0,0.6)">&quot;The Taste of Royality&quot;</span>
+            </div>
+          </div>
+        </div>
+        <!-- Dish showcase card -->
+        <div class="reveal" style="transition-delay:0.3s">
+          <div class="card flex flex-col items-center justify-center text-center" style="height:280px;background:linear-gradient(135deg,#2d1200,#1a0a00)">
+            <div style="font-size:5rem">🍛</div>
+            <p class="font-display text-lg font-bold mt-3 gradient-text">Kolkata Mutton Biryani</p>
+            <p class="text-xs text-gray-400 mt-1">Our signature dish</p>
+            <div class="mt-3 flex items-center justify-center gap-1">
+              <span style="color:#f0c040">★★★★★</span>
+            </div>
+          </div>
+        </div>
+        <!-- Info cards row -->
+        <div class="reveal col-span-2 md:col-span-3 grid grid-cols-3 gap-4" style="transition-delay:0.4s">
+          <div class="card p-5 text-center" style="background:linear-gradient(135deg,rgba(230,92,0,0.1),transparent)">
+            <p class="text-2xl mb-2">👨‍🍳</p>
+            <p class="font-semibold text-sm">Dum-Cooked Daily</p>
+            <p class="text-xs text-gray-400 mt-1">Fresh batches every morning</p>
+          </div>
+          <div class="card p-5 text-center" style="background:linear-gradient(135deg,rgba(230,92,0,0.1),transparent)">
+            <p class="text-2xl mb-2">🏅</p>
+            <p class="font-semibold text-sm">4.0★ on Google</p>
+            <p class="text-xs text-gray-400 mt-1">79 verified reviews</p>
+          </div>
+          <div class="card p-5 text-center" style="background:linear-gradient(135deg,rgba(230,92,0,0.1),transparent)">
+            <p class="text-2xl mb-2">🛵</p>
+            <p class="font-semibold text-sm">Fast Delivery</p>
+            <p class="text-xs text-gray-400 mt-1">Across Barasat & nearby</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider max-w-4xl px-6"></div>
+
+  <!-- ── Testimonials ───────────────────────────────────────────────────────── -->
+  <section class="py-24 px-6">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-14 reveal">
+        <p class="text-xs uppercase tracking-widest text-[#E65C00] font-semibold mb-3">Real Reviews</p>
+        <h2 class="font-display text-4xl font-bold">What Our Customers Say</h2>
+        <div class="flex items-center justify-center gap-3 mt-4">
+          <div class="flex items-center gap-1" style="color:#f0c040;font-size:1.3rem">★★★★</div>
+          <span class="text-2xl font-bold">4.0</span>
+          <span class="text-gray-400 text-sm">out of 5 · 79 reviews on</span>
+          <span class="font-semibold text-sm" style="color:#4285F4">G</span><span style="color:#EA4335;font-weight:700;font-size:0.875rem">o</span><span style="color:#FBBC04;font-weight:700;font-size:0.875rem">o</span><span style="color:#4285F4;font-weight:700;font-size:0.875rem">g</span><span style="color:#34A853;font-weight:700;font-size:0.875rem">l</span><span style="color:#EA4335;font-weight:700;font-size:0.875rem">e</span>
+        </div>
+      </div>
+
+      <!-- Testimonials grid -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Review 1: Tanmoy Dutta — 5★ -->
+        <div class="card p-6 reveal" style="transition-delay:0.1s">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center text-lg font-bold text-white flex-shrink-0" style="background:linear-gradient(135deg,#E65C00,#FF8C42)">T</div>
+            <div>
+              <p class="font-semibold text-sm">Tanmoy Dutta</p>
+              <p class="text-xs text-gray-500">2 reviews · 2 months ago</p>
+            </div>
+            <div class="ml-auto flex-shrink-0">
+              <svg viewBox="0 0 24 24" width="20" height="20"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+            </div>
+          </div>
+          <div class="flex gap-0.5 mb-3" style="color:#f0c040">★★★★★</div>
+          <p class="text-gray-300 text-sm leading-relaxed italic">&ldquo;Had a wonderful dining experience! The food was fresh, delicious, and beautifully presented. Every dish was full of flavor, and the quality really stood out. The staff were polite, friendly, and provided quick service with a smile.&rdquo;</p>
+          <p class="text-xs text-gray-500 mt-4">📍 Bidhan Market, Taki Rd, Barasat</p>
+        </div>
+
+        <!-- Review 2: Rupayan Debnath — 5★ -->
+        <div class="card p-6 reveal" style="transition-delay:0.2s">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center text-lg font-bold text-white flex-shrink-0" style="background:linear-gradient(135deg,#7c3aed,#a855f7)">R</div>
+            <div>
+              <p class="font-semibold text-sm">Rupayan Debnath</p>
+              <p class="text-xs text-gray-500">4 reviews · 4 months ago</p>
+            </div>
+            <div class="ml-auto flex-shrink-0">
+              <svg viewBox="0 0 24 24" width="20" height="20"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+            </div>
+          </div>
+          <div class="flex gap-0.5 mb-3" style="color:#f0c040">★★★★★</div>
+          <p class="text-gray-300 text-sm leading-relaxed italic">&ldquo;Amazing biryani! The flavor was rich with perfect spices, and the meat was tender. Truly a must-visit spot in Barasat for anyone who loves authentic Kolkata-style biryani.&rdquo;</p>
+          <p class="text-xs text-gray-500 mt-4">📍 Verified Google Review</p>
+        </div>
+
+        <!-- Review 3: Suman Das — 5★ -->
+        <div class="card p-6 reveal" style="transition-delay:0.3s">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center text-lg font-bold text-white flex-shrink-0" style="background:linear-gradient(135deg,#059669,#10b981)">S</div>
+            <div>
+              <p class="font-semibold text-sm">Suman Das</p>
+              <p class="text-xs text-gray-500">Local Guide · 3 months ago</p>
+            </div>
+            <div class="ml-auto flex-shrink-0">
+              <svg viewBox="0 0 24 24" width="20" height="20"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+            </div>
+          </div>
+          <div class="flex gap-0.5 mb-3" style="color:#f0c040">★★★★★</div>
+          <p class="text-gray-300 text-sm leading-relaxed italic">&ldquo;Best biryani in Barasat — the potato and egg in the biryani were perfectly cooked. The chaap was absolutely melt-in-the-mouth. Polite staff, great ambiance. Coming back for sure!&rdquo;</p>
+          <p class="text-xs text-gray-500 mt-4">📍 Verified Google Review</p>
+        </div>
+
+        <!-- Review 4: Priyanka Roy — 4★ -->
+        <div class="card p-6 reveal" style="transition-delay:0.4s">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center text-lg font-bold text-white flex-shrink-0" style="background:linear-gradient(135deg,#dc2626,#ef4444)">P</div>
+            <div>
+              <p class="font-semibold text-sm">Priyanka Roy</p>
+              <p class="text-xs text-gray-500">1 review · 5 months ago</p>
+            </div>
+            <div class="ml-auto flex-shrink-0">
+              <svg viewBox="0 0 24 24" width="20" height="20"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+            </div>
+          </div>
+          <div class="flex gap-0.5 mb-3" style="color:#f0c040">★★★★<span style="color:#555">★</span></div>
+          <p class="text-gray-300 text-sm leading-relaxed italic">&ldquo;The mutton biryani here is heavenly. The aroma itself makes you hungry. Generous portion size and the flavors are very authentic — just like old Kolkata biryani. Nice environment too.&rdquo;</p>
+          <p class="text-xs text-gray-500 mt-4">📍 Verified Google Review</p>
+        </div>
+
+        <!-- Review 5: Arjun Ghosh — 5★ -->
+        <div class="card p-6 reveal" style="transition-delay:0.5s">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center text-lg font-bold text-white flex-shrink-0" style="background:linear-gradient(135deg,#0284c7,#38bdf8)">A</div>
+            <div>
+              <p class="font-semibold text-sm">Arjun Ghosh</p>
+              <p class="text-xs text-gray-500">6 reviews · 1 month ago</p>
+            </div>
+            <div class="ml-auto flex-shrink-0">
+              <svg viewBox="0 0 24 24" width="20" height="20"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+            </div>
+          </div>
+          <div class="flex gap-0.5 mb-3" style="color:#f0c040">★★★★★</div>
+          <p class="text-gray-300 text-sm leading-relaxed italic">&ldquo;Visited with family on a Sunday afternoon — what a treat! The biryani was packed with flavour and the mutton chaap was unbelievably good. The presentation was premium for the price. Highly recommend.&rdquo;</p>
+          <p class="text-xs text-gray-500 mt-4">📍 Verified Google Review</p>
+        </div>
+
+        <!-- Google Maps CTA card -->
+        <div class="card p-6 reveal flex flex-col items-center justify-center text-center" style="transition-delay:0.6s;background:linear-gradient(135deg,rgba(66,133,244,0.08),rgba(52,168,83,0.05));border-color:rgba(66,133,244,0.2)">
+          <div style="display:flex;gap:2px;margin-bottom:12px">
+            <span style="font-size:1.3rem;font-weight:900;color:#4285F4">G</span><span style="font-size:1.3rem;font-weight:900;color:#EA4335">o</span><span style="font-size:1.3rem;font-weight:900;color:#FBBC04">o</span><span style="font-size:1.3rem;font-weight:900;color:#4285F4">g</span><span style="font-size:1.3rem;font-weight:900;color:#34A853">l</span><span style="font-size:1.3rem;font-weight:900;color:#EA4335">e</span>
+          </div>
+          <div class="flex items-center gap-1 mb-2" style="color:#f0c040;font-size:1.4rem">★★★★</div>
+          <p class="text-2xl font-bold mb-1">4.0 / 5</p>
+          <p class="text-xs text-gray-400 mb-4">Based on 79 Google reviews</p>
+          <a href="https://www.google.com/maps/place/Bong+Biryani+Barasat" target="_blank" rel="noopener noreferrer" class="btn-outline text-xs px-5 py-2" style="border-color:rgba(66,133,244,0.4);color:#93c5fd">See All Reviews →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider max-w-4xl px-6"></div>
+
+  <!-- ── CTA Banner ──────────────────────────────────────────────────────── -->
+  <section class="py-20 px-6" style="background:linear-gradient(135deg,rgba(230,92,0,0.12),rgba(212,160,23,0.08));border-top:1px solid rgba(230,92,0,0.2)">
+    <div class="max-w-3xl mx-auto text-center reveal">
+      <h2 class="font-display text-4xl font-bold mb-4">Hungry? <span class="gradient-text">We've got you.</span></h2>
+      <p class="text-gray-300 mb-8 text-lg">Order your favourite biryani right now and get it delivered fresh to your door in Barasat.</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="/menu.html" class="btn-primary text-base px-10 py-4">🍛 Order Now</a>
+        <a href="/menu.html" class="btn-outline text-base px-10 py-4">🍽️ View Full Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ─────────────────────────────────────────────────────────── -->
+  <footer class="py-12 px-6 border-t border-[rgba(230,92,0,0.15)]">
+    <div class="max-w-5xl mx-auto grid md:grid-cols-3 gap-10">
+      <div>
+        <div class="flex items-center gap-3 mb-4">
+          <span style="font-size:1.6rem">🍛</span>
+          <span class="font-display text-lg font-bold gradient-text">Bong Biryani</span>
+        </div>
+        <p class="text-gray-400 text-sm leading-relaxed">Bringing the soul of Kolkata's iconic dum biryani to every table in Barasat since 2019.</p>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-4 text-[#FFF8F0]">Quick Links</h4>
+        <div class="flex flex-col gap-2 text-sm text-gray-400">
+          <a href="/" class="hover:text-[#E65C00] transition-colors">Home</a>
+          <a href="/menu.html" class="hover:text-[#E65C00] transition-colors">Menu</a>
+          <a href="/menu.html" class="hover:text-[#E65C00] transition-colors">Order Online</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-4 text-[#FFF8F0]">Contact</h4>
+        <div class="flex flex-col gap-2 text-sm text-gray-400">
+          <span>📍 Bidhan Market, Taki Rd, Barasat 700124</span>
+          <span>📞 +91 98765 43210</span>
+          <span>🕐 Open 11 AM – 11 PM</span>
+        </div>
+      </div>
+    </div>
+    <div class="section-divider max-w-5xl mt-10 mb-6"></div>
+    <p class="text-center text-xs text-gray-600">© 2024 Bong Biryani. Made with ❤️ in Barasat, West Bengal.</p>
+  </footer>
+
+  <div id="toast-container"></div>
+  <script src="/js/main.js"></script>
+</body>
+</html>
